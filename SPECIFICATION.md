@@ -36,6 +36,7 @@ nicht ohne ausdrückliche Anforderung verändert werden.
 
 ## `parse_time(time_text)`
 
+
 Konvertiert eine Uhrzeit mit einem Doppelpunkt in Minuten seit Mitternacht.
 
 ```python
